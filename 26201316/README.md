@@ -2,7 +2,7 @@
 
 ## Run instructions
 
-From the repository root, run these commands.
+From the repository directory 26201316, run these commands.
 
 ```sh
 python3 -m venv .venv
